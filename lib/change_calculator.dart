@@ -2,7 +2,7 @@
 // ฟังก์ชันคำนวณรายละเอียดเงินทอน
 
 Map<String, int> calculateChangeDetail(double change) {
-  int baht = change.floor();
+  int baht = change.floor();// .floor() ปัดเศษทิ้ง
   int satang = ((change - baht) * 100).round();
   Map<String, int> result = {};
 

@@ -54,6 +54,7 @@ class ItemComponent extends StatelessWidget {
                     "ราคา: ${price.toStringAsFixed(2)} บาท",
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(color: Colors.green, fontWeight: FontWeight.bold, fontSize: 16),
                   ),
                   Text(
                     "คงเหลือ: $stock",
@@ -68,12 +69,14 @@ class ItemComponent extends StatelessWidget {
                         onPressed: onDecrease,
                         icon: const Icon(Icons.remove_circle),
                         color: Colors.red,
+                        iconSize: 40,
                       ),
                       Text("$qty", style: const TextStyle(fontSize: 18)),
                       IconButton(
                         onPressed: onIncrease,
                         icon: const Icon(Icons.add_circle),
                         color: Colors.green,
+                        iconSize: 40,
                       ),
                     ],
                   )

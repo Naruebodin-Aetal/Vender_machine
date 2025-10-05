@@ -144,7 +144,7 @@ class _MenuScreenState extends State<MenuScreen> {
             Expanded(
                child: GridView.count(
                  crossAxisCount: 2,
-                 childAspectRatio: 0.54,//คือการกำหนดอัตราส่วนระหว่างความกว้างและความสูงของแต่ละการ์ดใน GridView
+                 childAspectRatio: 1,//คือการกำหนดอัตราส่วนระหว่างความกว้างและความสูงของแต่ละการ์ดใน GridView
                  crossAxisSpacing: 12,//ระยะห่างแนวนอนระหว่างการ์ดแต่ละใบ
                  children: menu.keys.map((item) {
                    return ItemComponent(

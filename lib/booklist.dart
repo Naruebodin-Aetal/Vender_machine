@@ -1,8 +1,6 @@
-// booklist.dart
 // รายการหนังสือการ์ตูนทั้งหมด
-
 final Map<String, Map<String, dynamic>> bookList = {
-  "Blulock Vol.1": {
+  "Bluelock Vol.1": {
     "price": 45.50,
     "stock": 5,
     "qty": 0,
@@ -61,5 +59,29 @@ final Map<String, Map<String, dynamic>> bookList = {
     "stock": 4,
     "qty": 0,
     "image": "assets/Vinland_Saga,_volume_1_thai_version.jpg"
+  },
+  "Dandadan Vol.1": {
+    "price": 90.25,
+    "stock": 3,
+    "qty": 0,
+    "image": "assets/dandadan.jpg"
+  },
+  "Death Note Vol.1": {
+    "price": 69,
+    "stock": 5,
+    "qty": 0,
+    "image": "assets/death_note.jpg"
+  },
+  "MAD Vol.1": {
+    "price": 149,
+    "stock": 4,
+    "qty": 0,
+    "image": "assets/MAD.jpg"
+  },
+  "กำเนิดบาปทาโกปี้ Vol.1": {
+    "price": 100,
+    "stock": 6,
+    "qty": 0,
+    "image": "assets/takopi.jpg"
   },
 };
