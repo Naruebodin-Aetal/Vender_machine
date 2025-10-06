@@ -1,5 +1,3 @@
-// menu_logic.dart
-// ฟังก์ชัน logic สำหรับจัดการสินค้าและการชำระเงิน
 import 'package:flutter/material.dart';
 
 // คำนวณราคารวม

@@ -1,6 +1,3 @@
-// change_calculator.dart
-// ฟังก์ชันคำนวณรายละเอียดเงินทอน
-
 Map<String, int> calculateChangeDetail(double change) {
   int baht = change.floor();// .floor() ปัดเศษทิ้ง
   int satang = ((change - baht) * 100).round();
